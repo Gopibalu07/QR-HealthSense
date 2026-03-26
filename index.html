@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>QR-HealthSense Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <div class="container">
+    <h2 id="patientID">Loading...</h2>
+
+    <!-- Patient Profile -->
+    <div class="profile">
+      <h3>Patient Details</h3>
+      <p><b>Name:</b> <span id="pname">--</span></p>
+      <p><b>Age:</b> <span id="page">--</span></p>
+      <p><b>Gender:</b> <span id="pgender">--</span></p>
+      <p><b>Blood Group:</b> <span id="pblood">--</span></p>
+    </div>
+
+    <!-- Vitals -->
+    <div class="vital">
+      <span>🌡 Temperature</span>
+      <span id="temp">--</span>
+    </div>
+
+    <div class="vital">
+      <span>❤️ Heart Rate</span>
+      <span id="bpm">--</span>
+    </div>
+
+    <div class="vital">
+      <span>⚠ Status</span>
+      <span id="alert">--</span>
+    </div>
+
+    <!-- Charts -->
+    <div class="charts">
+      <div class="chart-box">
+        <canvas id="hrChart"></canvas>
+      </div>
+      <div class="chart-box">
+        <canvas id="tempChart"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

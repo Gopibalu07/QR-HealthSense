@@ -1,0 +1,106 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* PREVENT SIDE SCROLL */
+html, body {
+  overflow-x: hidden;
+}
+
+/* BACKGROUND */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eef2f3, #d9e4ec);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+/* MAIN CONTAINER */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* HEADER */
+#patientID {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 25px;
+}
+
+/* PROFILE */
+.profile {
+  background: #f3f6fa;
+  padding: 18px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+/* VITALS */
+.vital {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9fafc;
+  padding: 14px 18px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+/* STATUS COLORS */
+.normal {
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+.danger {
+  color: #c62828;
+  font-weight: bold;
+}
+
+/* CHARTS LAYOUT */
+.charts {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  width: 100%;
+}
+
+.chart-box {
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+/* FIX CANVAS SIZE */
+.chart-box canvas {
+  width: 100% !important;
+  height: 300px !important;
+}
+
+/* MOBILE VIEW */
+@media (max-width: 768px) {
+  .charts {
+    grid-template-columns: 1fr;
+  }
+
+  .container {
+    padding: 20px;
+  }
+
+  .vital {
+    font-size: 16px;
+  }
+}
